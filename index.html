@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facials Med Spa Lubbock Texas | K-Glow MD Aesthetics</title>
+<meta name="description" content="Facials Med Spa Lubbock Texas | K-Glow MD Aesthetics — K-Lux micro-infusion facials, skin rejuvenation, Botox, fillers, laser hair removal, and hair restoration in Lubbock, Texas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F5F2EA;
+    --slate: #2E3B4E;
+    --slate-dp: #1E2733;
+    --amber: #C6883C;
+    --line: rgba(46,59,78,0.15);
+    --ink: #262420;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Sora', sans-serif;
+    font-size: 17px;
+    line-height: 1.72;
+  }
+
+  .hero {
+    position: relative;
+    padding: 72px 24px 58px;
+    text-align: center;
+    background: var(--slate);
+    color: var(--paper);
+    overflow: hidden;
+  }
+
+  .rays {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 360px;
+    height: 200px;
+    opacity: 0.5;
+  }
+
+  .eyebrow {
+    position: relative;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+
+  h1 {
+    position: relative;
+    font-family: 'Spectral', serif;
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    line-height: 1.12;
+    margin: 14px auto 16px;
+    max-width: 760px;
+  }
+
+  .hero-sub {
+    position: relative;
+    max-width: 540px;
+    margin: 0 auto;
+    color: #C9D0DC;
+    font-size: 16px;
+  }
+
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 8px 24px 40px;
+  }
+
+  .lede {
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.28rem;
+    line-height: 1.55;
+    margin-top: 38px;
+    color: var(--slate-dp);
+  }
+
+  a { color: var(--amber); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+
+  h2 {
+    font-family: 'Spectral', serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: var(--slate-dp);
+    margin: 46px 0 6px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+
+  h3.eyebrow-h {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin: 46px 0 4px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+
+  h2.no-rule { margin-top: 6px; border-top: none; padding-top: 0; }
+
+  p { margin: 14px 0; }
+
+  .service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 18px 0 6px;
+  }
+
+  .service-chip {
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 12px 14px;
+    background: #fff;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--slate-dp);
+  }
+
+  .pull {
+    margin: 30px 0;
+    padding: 20px 24px;
+    background: #fff;
+    border-left: 3px solid var(--amber);
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    font-size: 1.08rem;
+    color: var(--slate-dp);
+  }
+
+  .visit-card {
+    margin-top: 50px;
+    padding: 30px 28px;
+    background: var(--slate);
+    color: var(--paper);
+    border-radius: 4px;
+  }
+
+  .visit-card h2 { color: #fff; border-top: none; margin-top: 0; padding-top: 0; }
+  .visit-card a { color: #fff; font-weight: 600; text-decoration-color: var(--amber); }
+
+  .np {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    font-size: 14.5px;
+    margin-top: 14px;
+    color: #C9D0DC;
+  }
+
+  .faq { margin-top: 54px; }
+  .faq h2 { border-top: none; padding-top: 0; }
+
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 16px 0;
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15.5px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--slate-dp);
+  }
+
+  summary::-webkit-details-marker { display: none; }
+
+  summary::after {
+    content: "+";
+    font-family: 'Spectral', serif;
+    font-size: 22px;
+    color: var(--amber);
+    margin-left: 12px;
+  }
+
+  details[open] summary::after { content: "–"; }
+
+  details p { margin: 10px 0 0; color: #4c463f; font-size: 15px; }
+
+  footer {
+    text-align: center;
+    padding: 30px 24px 48px;
+    font-size: 13px;
+    color: #8c8579;
+  }
+
+  @media (max-width: 480px) {
+    .hero { padding: 52px 18px 44px; }
+    main { padding: 8px 18px 32px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <svg class="rays" viewBox="0 0 360 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="180" cy="0" r="30" stroke="#C6883C" stroke-width="1.2"/>
+    <line x1="180" y1="0" x2="60" y2="150" stroke="#C6883C" stroke-width="1"/>
+    <line x1="180" y1="0" x2="180" y2="180" stroke="#C6883C" stroke-width="1"/>
+    <line x1="180" y1="0" x2="300" y2="150" stroke="#C6883C" stroke-width="1"/>
+  </svg>
+  <div class="eyebrow">Lubbock, Texas</div>
+  <h1>Facials Med Spa Lubbock Texas</h1>
+  <p class="hero-sub">K-Lux micro-infusion facials, skin rejuvenation, Botox, fillers, laser hair removal, and hair restoration — all under one roof at K-Glow MD Aesthetics.</p>
+</div>
+
+<main>
+  <p class="lede">A dad from the Overton area mentioned once that his wife's weekly facial habit used to seem excessive to him, until he noticed how much better her skin looked compared to his own after a rough, sun-heavy summer working outdoors. He booked his own consultation not long after. It's a reminder that a good <a href="https://kglowmd.com/">Facials Med Spa Lubbock Texas</a> practice isn't just for special occasions, and it isn't only for women either.</p>
+
+  <p>Med Spa Lubbock Texas | K-Glow MD Aesthetics, founded by Dr. Seunghee Fuller, operates out of 4716 111th Drive, Lubbock, Texas 79424. The practice blends Korean beauty philosophy with physician-level medical care, an approach that applies just as much to facials as it does to injectables.</p>
+
+  <h2>Facials Aren't Just a Women's Treatment</h2>
+  <p>A lot of men assume facials and skin treatments aren't really for them, especially in a place like Lubbock where outdoor work and constant sun exposure are common. That assumption doesn't hold up well once patients see how much a regular facial can improve skin that's spent years under West Texas sun with no real protection or maintenance routine.</p>
+
+  <div class="service-grid">
+    <div class="service-chip">K-Lux Facials</div>
+    <div class="service-chip">Skin Rejuvenation</div>
+    <div class="service-chip">Botox / Letybo</div>
+    <div class="service-chip">Dermal Fillers</div>
+    <div class="service-chip">Laser Hair Removal</div>
+    <div class="service-chip">Hair Restoration</div>
+  </div>
+
+  <h3 class="eyebrow-h">Spotlight Service</h3>
+  <h2 class="no-rule">K-Lux Micro-Infusion Facials</h2>
+  <p>K-Lux micro-infusion facials deliver hydration and active ingredients deeper into the skin than a standard surface treatment. That dad from Overton started with K-Lux specifically because his skin needed more than surface hydration after years of sun exposure, and he noticed a difference within his first couple of sessions.</p>
+
+  <h2>Skin Rejuvenation for Long-Term Sun Damage</h2>
+  <p>Beyond facials, K-Glow treats accumulated sun damage and texture concerns with XERF skin tightening, Ultra LaseMD, Korean RF microneedling through Potenza, and PicoSure Pro for pigmentation. These treatments are common among patients who've spent years outdoors without much of a skincare routine, regardless of gender.</p>
+
+  <div class="pull">"Trust in a Facials Med Spa Lubbock Texas practice tends to spread household by household, rather than through advertising."</div>
+
+  <h2>Botox, Filler, and the Rest of the Menu</h2>
+  <p>Letybo treats forehead lines, frown lines, and crow's feet, with results settling in around two weeks. Dermal fillers restore volume in the cheeks and lips. Titanium laser hair removal and KeraLase hair restoration round out the practice's full range of services for patients working on more than one concern.</p>
+
+  <h2>A Practice Where Results Speak for Themselves</h2>
+  <p>That dad's story is a common one here. A spouse notices results, mentions it enough times that the other person finally books their own visit, and ends up sticking with a regular facial or skin routine they hadn't considered before.</p>
+  <p>Anyone weighing options for a <a href="https://kglowmd.com/">Facials Med Spa Lubbock Texas</a> that treats skin seriously regardless of who's sitting in the chair tends to find their way here eventually.</p>
+
+  <div class="visit-card">
+    <h2>Where to Find Us</h2>
+    <p>Reviews and directions are available on this <a href="https://share.google/mugfFrFUcqOGvKDbI">Facials Med Spa Lubbock Texas</a> Google Business Profile.</p>
+    <div class="np">
+      <span>4716 111th Drive, Lubbock, Texas 79424</span>
+      <span>(713) 263-4589</span>
+      <span>Mon–Fri, 8:30 AM – 6:00 PM</span>
+    </div>
+  </div>
+
+  <div class="faq">
+    <h2>Questions Patients Ask</h2>
+
+    <details>
+      <summary>Are facials only for women?</summary>
+      <p>No, plenty of male patients come in for facials, especially those dealing with years of sun exposure from outdoor work.</p>
+    </details>
+
+    <details>
+      <summary>What makes K-Lux facials different from a basic facial?</summary>
+      <p>They deliver hydration and active ingredients deeper into the skin than a surface-level treatment.</p>
+    </details>
+
+    <details>
+      <summary>How do I know if I need a facial or a bigger skin treatment?</summary>
+      <p>That gets figured out during a consultation, based on your specific skin concerns.</p>
+    </details>
+
+    <details>
+      <summary>Can facials be paired with other services?</summary>
+      <p>Yes, many patients combine facials with Botox, filler, or laser hair removal.</p>
+    </details>
+
+    <details>
+      <summary>Is there downtime after a facial?</summary>
+      <p>Typically none, most patients return to their day right away.</p>
+    </details>
+
+    <details>
+      <summary>Do I need an appointment or can I walk in?</summary>
+      <p>An appointment is recommended so your treatment can be planned around your schedule and skin needs.</p>
+    </details>
+
+    <details>
+      <summary>What does a facial typically cost?</summary>
+      <p>Pricing depends on the specific treatment, reviewed clearly during your visit.</p>
+    </details>
+  </div>
+</main>
+
+<footer>
+  Med Spa Lubbock Texas | K-Glow MD Aesthetics — 4716 111th Drive, Lubbock, Texas 79424 — (713) 263-4589 — Mon–Fri, 8:30 AM – 6:00 PM, closed Sat–Sun — Founder: Dr. Seunghee Fuller
+</footer>
+
+</body>
+</html>
